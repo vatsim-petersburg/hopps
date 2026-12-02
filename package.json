@@ -1,6 +1,6 @@
 {
   "name": "hopps",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Heavily opinionated wrapper for amqplib",
   "type": "module",
   "keywords": [
