@@ -1,9 +1,5 @@
 ## 1.2.1
-## What's Changed
-* chore: harden ci & bump deps by @itsdyzoon in https://github.com/vatsim-petersburg/hopps/pull/8
-
-
-**Full Changelog**: https://github.com/vatsim-petersburg/hopps/compare/v1.2.0...v1.2.1
+- harden ci & bump deps
 
 ## 1.2.0
 - Added leveled logs
